@@ -11,3 +11,14 @@
 .d3-on .d3 { --rx: 0deg; --ry: 0deg; --tz: 0px; --s: 1; transform: perspective(1100px) translate3d(0, 0, var(--tz)) rotateX(var(--rx)) rotateY(var(--ry)) scale(var(--s)); will-change: transform; backface-visibility: hidden; transition-property: opacity, translate, border-color, box-shadow; }
 .d3-on .d3:hover { transform: perspective(1100px) translate3d(0, -4px, 30px) rotateX(calc(var(--my, 0) * -5deg)) rotateY(calc(var(--mx, 0) * 7deg)); transition-property: transform, opacity, translate, border-color, box-shadow; transition-duration: .25s; }
 @media (prefers-reduced-motion: reduce) { #d3-stage { display: none; } .d3-on .d3, .d3-on .d3:hover { transform: none; } }
+
+/* Deskline project card: full-width feature on desktop */
+#portfolio-grid > .portfolio-item[data-arg="project-8"] { grid-column: 1 / -1; }
+@media (min-width: 1024px) {
+  #portfolio-grid > .portfolio-item[data-arg="project-8"] { flex-direction: row; }
+  #portfolio-grid > .portfolio-item[data-arg="project-8"] > .h-52 { height: auto !important; min-height: 24rem; flex: 1.5 1 0; }
+  #portfolio-grid > .portfolio-item[data-arg="project-8"] > .p-6 { flex: 1 1 0; padding: 2.5rem; }
+  #portfolio-grid > .portfolio-item[data-arg="project-8"] h3 { font-size: 1.6rem; line-height: 1.2; }
+  #portfolio-grid > .portfolio-item[data-arg="project-8"] p { -webkit-line-clamp: 5; font-size: .95rem; line-height: 1.65; }
+}
+.portfolio-item[data-arg="project-8"] .work-thumb { object-position: center; }

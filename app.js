@@ -55,6 +55,23 @@ function initPortfolio() {
             {caption: 'Hotel Comparison Executive Summary, Meeting Agenda, Packing List, Action Items', src: 'assets/work/ea-04.webp'}
         ];
 
+        const DESKLINE_SAMPLES = [
+            {caption: 'Landing page: "Drop your videos. Your bots handle the rest."', src: 'assets/work/deskline-01.webp'},
+            {caption: 'Dashboard: clients, active workflows, scheduled posts and items waiting for approval', src: 'assets/work/deskline-02.webp'},
+            {caption: 'Client management: each client has its own brand voice, platforms and content pillars', src: 'assets/work/deskline-03.webp'},
+            {caption: 'Content strategy: suggested posting week built from each client\'s content pillars', src: 'assets/work/deskline-04.webp'},
+            {caption: 'Content generator: client, platform, content type, tone, objective and writing mode', src: 'assets/work/deskline-05.webp'},
+            {caption: 'Videos: drop video links and get a caption and posting plan for each platform', src: 'assets/work/deskline-06.webp'},
+            {caption: 'Graphic assistant: branded post layouts with headline, colors and logo', src: 'assets/work/deskline-07.webp'},
+            {caption: 'Content calendar: monthly view of scheduled posts by client and platform', src: 'assets/work/deskline-08.webp'},
+            {caption: 'Publishing center: platform connections and the publishing queue', src: 'assets/work/deskline-09.webp'},
+            {caption: 'Community management: comment inbox sorted by priority and category', src: 'assets/work/deskline-10.webp'},
+            {caption: 'Analytics and reports: impressions, reach, engagement and top posts (sample data)', src: 'assets/work/deskline-11.webp'},
+            {caption: 'Automation workflows: content pipeline runs, scheduler and notifications', src: 'assets/work/deskline-12.webp'},
+            {caption: 'AI bot office: isometric view of the bot team and what each one is working on', src: 'assets/work/deskline-13.webp'},
+            {caption: 'Settings: security, background scheduler and optional AI provider connections', src: 'assets/work/deskline-14.webp'}
+        ];
+
         const modalData = {
             'service-ea': {
                 category: 'Executive Assistance & Travel',
@@ -167,6 +184,22 @@ function initPortfolio() {
                 tools: 'HTML Email Design, Canva, Email Automation Tools',
                 value: 'Drives subscriber engagement immediately after signup.',
                 images: SOLAR_SAMPLES
+            },
+            'project-8': {
+                category: 'Web App & Automation',
+                title: 'Deskline: Social Media Operations App',
+                description: 'A working web app concept for running social media for several clients from one place: client brand profiles, content planning, post and graphic generation, a content calendar, publishing queue, community inbox, analytics and automated content pipelines. Every post waits for human approval before anything is scheduled. Screens show demo clients and sample data.',
+                deliverables: [
+                    'Client profiles with brand voice, platforms and content pillars',
+                    'Content strategy, content generator, graphic assistant and video planner',
+                    'Content calendar, publishing center and community management inbox',
+                    'Analytics and reports with CSV export (sample data)',
+                    'Automation workflows with approval steps, notifications and an AI bot office view'
+                ],
+                tools: 'Web App Design, Workflow Automation, Optional AI Providers (Claude, OpenAI, Gemini)',
+                value: 'Shows end-to-end product thinking: from a client brief to an approved, scheduled post, with a human in control at every step.',
+                imageGrid: true,
+                images: DESKLINE_SAMPLES
             }
         };
 
@@ -673,8 +706,8 @@ function initPortfolio() {
 
 ;(function () {
   // Work cards show a real sample from each project instead of a text mock-up
-  var THUMBS = { 'project-1': 'ea-03', 'project-2': 'expense-01', 'project-3': 'network-01', 'project-4': 'pipeline-01', 'project-5': 'landing-01', 'project-6': 'solar-01', 'project-7': 'social-04' };
-  var ALT = { 'project-1': 'Travel planning and hotel matrix sample', 'project-2': 'Expense and multi-currency tracker sample', 'project-3': 'Executive network intelligence sample', 'project-4': 'Lead pipeline dashboard sample', 'project-5': 'Landing page design sample', 'project-6': 'Solar energy welcome email sample', 'project-7': 'Social media promo poster sample' };
+  var THUMBS = { 'project-1': 'ea-03', 'project-2': 'expense-01', 'project-3': 'network-01', 'project-4': 'pipeline-01', 'project-5': 'landing-01', 'project-6': 'solar-01', 'project-7': 'social-04', 'project-8': 'deskline-13' };
+  var ALT = { 'project-1': 'Travel planning and hotel matrix sample', 'project-2': 'Expense and multi-currency tracker sample', 'project-3': 'Executive network intelligence sample', 'project-4': 'Lead pipeline dashboard sample', 'project-5': 'Landing page design sample', 'project-6': 'Solar energy welcome email sample', 'project-7': 'Social media promo poster sample', 'project-8': 'Deskline AI bot office screen' };
   function src(n) { return (window.__IMG && window.__IMG[n]) || 'assets/work/' + n + '.webp'; }
   [].slice.call(document.querySelectorAll('.portfolio-item')).forEach(function (card) {
     var k = card.getAttribute('data-arg'), box = card.querySelector('.h-52');

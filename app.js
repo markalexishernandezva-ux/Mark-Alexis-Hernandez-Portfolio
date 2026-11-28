@@ -72,6 +72,15 @@ function initPortfolio() {
             {caption: 'Settings: security, background scheduler and optional AI provider connections', src: 'assets/work/deskline-14.webp'}
         ];
 
+        const CRM_SAMPLES = [
+            {caption: 'Dashboard: oral intake and urine output for a chosen date range, latest blood sugar, blood pressure and temperature, plus a 7-day chart', src: 'assets/work/crm-01.webp'},
+            {caption: 'Observations: every recorded reading in a table with edit, delete and CSV export', src: 'assets/work/crm-02.webp'},
+            {caption: 'Add observation: intake, urine output, blood sugar, blood pressure, temperature and remarks. Missing readings are never treated as normal', src: 'assets/work/crm-03.webp'},
+            {caption: 'Patient details: ID, age, ward and bed, diagnosis, attending physician and notes', src: 'assets/work/crm-04.webp'},
+            {caption: 'Add patient: record a new patient profile', src: 'assets/work/crm-05.webp'},
+            {caption: 'Dashboard in dark mode', src: 'assets/work/crm-06.webp'}
+        ];
+
         const modalData = {
             'service-ea': {
                 category: 'Executive Assistance & Travel',
@@ -200,6 +209,22 @@ function initPortfolio() {
                 value: 'Shows end-to-end product thinking: from a client brief to an approved, scheduled post, with a human in control at every step.',
                 imageGrid: true,
                 images: DESKLINE_SAMPLES
+            },
+            'project-9': {
+                category: 'Web App & Automation',
+                title: 'Patient Monitoring CRM',
+                description: 'A working web app concept for tracking patient observations on a ward: patient list with search, a dashboard with intake and urine output over any date range, latest blood sugar, blood pressure and temperature, and a 7-day chart. Data is stored in the browser with backup export and import, plus CSV export. Screens show sample patients only, no real patient data.',
+                deliverables: [
+                    'Patient list with search by name, ID, ward or diagnosis',
+                    'Observation log: intake, urine output, blood sugar, blood pressure, temperature, remarks',
+                    'Dashboard with date-range totals, latest readings and a 7-day chart',
+                    'CSV export and JSON backup and restore',
+                    'Light and dark mode, mobile-friendly layout'
+                ],
+                tools: 'Web App Design, Data Entry Workflow, Dashboard Design',
+                value: 'Shows practical product thinking for care teams: fast data entry, clear summaries, and missing readings never shown as normal.',
+                imageGrid: true,
+                images: CRM_SAMPLES
             }
         };
 
@@ -706,8 +731,8 @@ function initPortfolio() {
 
 ;(function () {
   // Work cards show a real sample from each project instead of a text mock-up
-  var THUMBS = { 'project-1': 'ea-03', 'project-2': 'expense-01', 'project-3': 'network-01', 'project-4': 'pipeline-01', 'project-5': 'landing-01', 'project-6': 'solar-01', 'project-7': 'social-04', 'project-8': 'deskline-13' };
-  var ALT = { 'project-1': 'Travel planning and hotel matrix sample', 'project-2': 'Expense and multi-currency tracker sample', 'project-3': 'Executive network intelligence sample', 'project-4': 'Lead pipeline dashboard sample', 'project-5': 'Landing page design sample', 'project-6': 'Solar energy welcome email sample', 'project-7': 'Social media promo poster sample', 'project-8': 'Deskline AI bot office screen' };
+  var THUMBS = { 'project-1': 'ea-03', 'project-2': 'expense-01', 'project-3': 'network-01', 'project-4': 'pipeline-01', 'project-5': 'landing-01', 'project-6': 'solar-01', 'project-7': 'social-04', 'project-8': 'deskline-13', 'project-9': 'crm-01' };
+  var ALT = { 'project-1': 'Travel planning and hotel matrix sample', 'project-2': 'Expense and multi-currency tracker sample', 'project-3': 'Executive network intelligence sample', 'project-4': 'Lead pipeline dashboard sample', 'project-5': 'Landing page design sample', 'project-6': 'Solar energy welcome email sample', 'project-7': 'Social media promo poster sample', 'project-8': 'Deskline AI bot office screen', 'project-9': 'Patient Monitoring CRM dashboard' };
   function src(n) { return (window.__IMG && window.__IMG[n]) || 'assets/work/' + n + '.webp'; }
   [].slice.call(document.querySelectorAll('.portfolio-item')).forEach(function (card) {
     var k = card.getAttribute('data-arg'), box = card.querySelector('.h-52');

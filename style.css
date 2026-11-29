@@ -32,3 +32,9 @@
 :where(.space-y-1\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*1.5)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*1.5)*calc(1 - var(--tw-space-y-reverse)))}
 @media (hover:hover){.hover\:border-mineral-400:hover{border-color:var(--color-mineral-400)}}
 @media (min-width:40rem){.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Screenshot lightbox: full-width image that scrolls when taller than the screen */
+#lightbox { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 3.5rem 1rem 1.5rem; }
+#lightbox:not(.hidden) { display: flex; }
+#lightbox > img { max-height: none !important; width: 100%; max-width: min(100%, 1600px); height: auto; margin: auto; flex: 0 0 auto; }
+#lightbox > button { position: fixed; top: 1rem; right: 1rem; z-index: 2; }

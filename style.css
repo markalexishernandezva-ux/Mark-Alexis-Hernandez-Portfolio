@@ -22,3 +22,13 @@
   #portfolio-grid > .portfolio-item[data-arg="project-8"] p { -webkit-line-clamp: 5; font-size: .95rem; line-height: 1.65; }
 }
 .portfolio-item[data-arg="project-8"] .work-thumb { object-position: center; }
+
+/* Utilities used by the page content that were missing from the compiled build (parity with the Higgsfield site) */
+.line-clamp-3{-webkit-line-clamp:3;-webkit-box-orient:vertical;display:-webkit-box;overflow:hidden}
+.table{display:table}
+.cursor-zoom-in{cursor:zoom-in}
+.underline{text-decoration-line:underline}
+.text-\[11px\]{font-size:11px}
+:where(.space-y-1\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*1.5)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*1.5)*calc(1 - var(--tw-space-y-reverse)))}
+@media (hover:hover){.hover\:border-mineral-400:hover{border-color:var(--color-mineral-400)}}
+@media (min-width:40rem){.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
